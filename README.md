@@ -35,7 +35,17 @@ MLP показала наименьшую среднюю абсолютную о
 
 Откройте ноутбук в [Google Colab](https://colab.research.google.com/github/DmitriyNikitin2302/perm-apartment-price-study/blob/main/Perm_Apartment_MLP.ipynb) или Jupyter и выполните все ячейки сверху вниз. Первая ячейка ищет `newph.xlsx` в текущей рабочей папке. Если файла нет, она скачивает оригинал из Mendeley Data. Перед чтением таблицы ноутбук проверяет SHA‑256. Трансформер обучается на CPU.
 
-Для локального запуска нужны pandas, NumPy, Matplotlib, scikit-learn версии 1.6 или новее, openpyxl, threadpoolctl и PyTorch. Проверенный прогон использовал scikit-learn 1.8.0 и PyTorch 2.15.0+cpu.
+Для локального запуска используйте Python 3.12. Установите библиотеки из [requirements.txt](requirements.txt) в то же окружение, в котором работает ядро Jupyter.
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+Для установки CPU-сборки PyTorch выберите `CPU` в [инструкции PyTorch](https://pytorch.org/get-started/locally/) и выполните предложенную там команду перед установкой зависимостей. Проверенный прогон использовал scikit-learn 1.8.0 и PyTorch 2.15.0+cpu. Откройте `Perm_Apartment_MLP.ipynb` в Jupyter из корня репозитория и выполните все ячейки.
+
+## Границы исследования
+
+Метрики относятся к ценам предложения квартир в Перми в 2014–2015 гг. При замораживании графики показывают отклик обученных моделей при заданных значениях признаков. Причинный эффект числа комнат по этим данным оценить нельзя.
 
 ## Источник данных
 
